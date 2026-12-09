@@ -1,1 +1,9 @@
 web/sites/default/files/
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+.DS_Store
+.idea/
