@@ -1,0 +1,11 @@
+uuid: d8e94d13-ebfb-4270-af3e-656fa7e7c083
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_payment
+id: commerce_payment_method.token
+label: Token
+description: null
+targetEntityType: commerce_payment_method
+cache: true

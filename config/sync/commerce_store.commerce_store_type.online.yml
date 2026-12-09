@@ -1,0 +1,11 @@
+uuid: 7a344ad6-ae8e-487a-b586-08b11b4ca795
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: FGYrs0ZrjxSzRQMODyYqquV1UW5MN7S5wUG0Dp_OxWU
+id: online
+label: Online
+traits: {  }
+locked: false
+description: ''

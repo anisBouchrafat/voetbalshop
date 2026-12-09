@@ -1,0 +1,11 @@
+uuid: 57c3cad7-d342-4a7e-9d56-2ad61c1f4243
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_product
+id: commerce_product.token
+label: Token
+description: null
+targetEntityType: commerce_product
+cache: true

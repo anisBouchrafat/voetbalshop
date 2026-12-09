@@ -1,0 +1,11 @@
+uuid: 5332e8b0-e611-4972-b8db-993dea83833d
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+id: file.token
+label: Token
+description: null
+targetEntityType: file
+cache: true

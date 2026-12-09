@@ -1,0 +1,17 @@
+uuid: 3fe4eb3a-947c-460f-8ce4-ff5e7ee1c153
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_order
+  enforced:
+    module:
+      - commerce_cart
+      - commerce_product
+_core:
+  default_config_hash: ypSSN1X1uBdbiUNh4rouzoALW6AYcE_WIMjZDoPOxdY
+id: commerce_order_item.add_to_cart
+label: 'Add to cart'
+description: null
+targetEntityType: commerce_order_item
+cache: true
