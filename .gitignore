@@ -7,3 +7,11 @@ web/sites/default/files/
 /web/libraries/
 .DS_Store
 .idea/
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+.DS_Store
+.idea/
