@@ -1,0 +1,9 @@
+uuid: 4b886a5c-428e-4e38-a1a9-f7fe0c95daa7
+langcode: en
+status: true
+dependencies: {  }
+name: Club
+vid: club
+description: null
+weight: 0
+new_revision: false

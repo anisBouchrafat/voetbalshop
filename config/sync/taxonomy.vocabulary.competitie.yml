@@ -1,0 +1,9 @@
+uuid: 34744786-8740-4e3c-b7f8-0bcde379451e
+langcode: en
+status: true
+dependencies: {  }
+name: Competitie
+vid: competitie
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,9 @@
+uuid: b80223eb-72b3-4d3e-9237-631dba1ad42d
+langcode: en
+status: true
+dependencies: {  }
+name: Seizoen
+vid: seizoen
+description: null
+weight: 0
+new_revision: false
