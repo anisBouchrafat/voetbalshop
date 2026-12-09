@@ -1,18 +1,23 @@
-uuid: 3099ecb7-e821-47bb-9ecb-911a95d685e3
+uuid: 6985451f-2b43-44ef-be98-fa78ea67c1c8
 langcode: en
 status: true
 dependencies:
   config:
-    - commerce_product.commerce_product_variation_type.default
+    - commerce_product.commerce_product_variation_type.voetbalartikel
+    - field.field.commerce_product_variation.voetbalartikel.attribute_maat
   module:
     - commerce_price
-_core:
-  default_config_hash: dDLA40Axom_QFA79EWUpe_bWXWE8I_7MijzPkslbVfA
-id: commerce_product_variation.default.default
+id: commerce_product_variation.voetbalartikel.default
 targetEntityType: commerce_product_variation
-bundle: default
+bundle: voetbalartikel
 mode: default
 content:
+  attribute_maat:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   list_price:
     type: commerce_list_price
     weight: -1
@@ -35,7 +40,7 @@ content:
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 10
+    weight: 90
     region: content
     settings:
       display_label: true

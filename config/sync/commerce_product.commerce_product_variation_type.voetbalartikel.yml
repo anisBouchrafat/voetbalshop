@@ -1,0 +1,10 @@
+uuid: aae2381c-cb29-40c6-97eb-28ec98a15686
+langcode: en
+status: true
+dependencies: {  }
+id: voetbalartikel
+label: Voetbalartikel
+traits: {  }
+locked: false
+orderItemType: default
+generateTitle: true

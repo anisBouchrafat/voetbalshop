@@ -1,12 +1,10 @@
-uuid: 74a2ba8b-60df-410b-abaf-df16fc580901
+uuid: d53cc320-87d6-4ba5-808d-03dc0133bc40
 langcode: en
 status: true
 dependencies:
   module:
     - commerce_product
     - text
-_core:
-  default_config_hash: kufZUuvKrALobAT8VitcEeBDPWoNhRH3-5qE71uTkxE
 id: commerce_product.body
 field_name: body
 entity_type: commerce_product

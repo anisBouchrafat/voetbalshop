@@ -1,0 +1,29 @@
+uuid: 34bbea69-8aea-4f6c-a39a-a9cd7cc26c07
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.voetbalproduct
+    - field.storage.commerce_product.field_club
+    - taxonomy.vocabulary.club
+id: commerce_product.voetbalproduct.field_club
+field_name: field_club
+entity_type: commerce_product
+bundle: voetbalproduct
+label: Club
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      club: club
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

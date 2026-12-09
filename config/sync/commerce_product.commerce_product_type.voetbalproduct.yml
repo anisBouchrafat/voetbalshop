@@ -1,15 +1,13 @@
-uuid: b732dd6b-986c-40aa-b601-3f4f27655d54
+uuid: adf9b246-1bb8-4c68-b859-71090a9b5bed
 langcode: en
 status: true
 dependencies: {  }
-_core:
-  default_config_hash: _z3gRqT6raSp9842zsMlka4awElMiTaIMS4tZpjP3_E
-id: default
-label: Default
+id: voetbalproduct
+label: Voetbalproduct
 traits: {  }
 locked: false
 description: ''
 variationTypes:
-  - default
+  - voetbalartikel
 multipleVariations: true
 injectVariationFields: true

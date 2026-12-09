@@ -1,0 +1,29 @@
+uuid: 65df34e7-b49c-4b00-a37e-9c09c87ca07f
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.voetbalproduct
+    - field.storage.commerce_product.field_categorie
+    - taxonomy.vocabulary.categorie
+id: commerce_product.voetbalproduct.field_categorie
+field_name: field_categorie
+entity_type: commerce_product
+bundle: voetbalproduct
+label: Categorie
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      categorie: categorie
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

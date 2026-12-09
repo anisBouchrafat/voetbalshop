@@ -1,0 +1,19 @@
+uuid: a3346413-8455-4738-931b-ff43e1e6c0e3
+langcode: en
+status: true
+dependencies: {  }
+id: betaling_bij_afhaling
+label: 'Betaling bij afhaling'
+weight: null
+plugin: manual
+configuration:
+  display_label: Afhaal
+  mode: n/a
+  payment_method_types:
+    - credit_card
+  collect_billing_information: true
+  instructions:
+    value: ''
+    format: plain_text
+conditions: {  }
+conditionOperator: AND

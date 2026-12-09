@@ -1,0 +1,29 @@
+uuid: c6ee27ad-269b-44d5-a1c7-cc20012d6199
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.voetbalproduct
+    - field.storage.commerce_product.field_seizoen
+    - taxonomy.vocabulary.seizoen
+id: commerce_product.voetbalproduct.field_seizoen
+field_name: field_seizoen
+entity_type: commerce_product
+bundle: voetbalproduct
+label: Seizoen
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      seizoen: seizoen
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
