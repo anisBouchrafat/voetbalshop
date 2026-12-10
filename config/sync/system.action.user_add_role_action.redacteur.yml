@@ -1,0 +1,14 @@
+uuid: d2169e00-6d98-486f-bbf6-7ac79055805b
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.redacteur
+  module:
+    - user
+id: user_add_role_action.redacteur
+label: 'Add the Redacteur role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: redacteur

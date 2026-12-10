@@ -1,0 +1,14 @@
+uuid: 567c9855-ff4d-4b67-a3d6-4abde49213a4
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.winkelbeheerder
+  module:
+    - user
+id: user_remove_role_action.winkelbeheerder
+label: 'Remove the Winkelbeheerder role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: winkelbeheerder

@@ -1,0 +1,29 @@
+uuid: 96178cca-31cd-43d9-8bbd-5c56a73fe2bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - node.type.basic_page
+  module:
+    - contextual
+    - filter
+    - navigation
+    - node
+    - path
+    - system
+id: redacteur
+label: Redacteur
+weight: -9
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access navigation'
+  - 'create basic_page content'
+  - 'create url aliases'
+  - 'edit any basic_page content'
+  - 'edit own basic_page content'
+  - 'use text format basic_html'
+  - 'view the administration theme'

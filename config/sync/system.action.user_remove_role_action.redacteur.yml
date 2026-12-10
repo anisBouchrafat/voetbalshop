@@ -1,0 +1,14 @@
+uuid: 8bd9c1bc-daa4-430b-a6ea-b7ae5f533573
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.redacteur
+  module:
+    - user
+id: user_remove_role_action.redacteur
+label: 'Remove the Redacteur role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: redacteur

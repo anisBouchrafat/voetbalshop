@@ -13,7 +13,7 @@ _core:
   default_config_hash: og55Zu0F-q-X8zG0Ohrls49zws6IrmmosZS-30Es8vw
 id: content_editor
 label: 'Content editor'
-weight: 2
+weight: -5
 is_admin: false
 permissions:
   - 'access administration pages'

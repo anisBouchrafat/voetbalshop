@@ -1,0 +1,57 @@
+uuid: 6a333314-2330-4e86-a7c6-558f0a35c4d7
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - taxonomy.vocabulary.categorie
+    - taxonomy.vocabulary.club
+    - taxonomy.vocabulary.competitie
+    - taxonomy.vocabulary.merk
+    - taxonomy.vocabulary.seizoen
+  module:
+    - commerce
+    - commerce_order
+    - commerce_product
+    - commerce_store
+    - contextual
+    - filter
+    - navigation
+    - node
+    - system
+    - taxonomy
+id: winkelbeheerder
+label: Winkelbeheerder
+weight: -8
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access commerce administration pages'
+  - 'access commerce_order overview'
+  - 'access commerce_product overview'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access navigation'
+  - 'access taxonomy overview'
+  - 'create terms in categorie'
+  - 'create terms in club'
+  - 'create terms in competitie'
+  - 'create terms in merk'
+  - 'create terms in seizoen'
+  - 'create voetbalproduct commerce_product'
+  - 'delete any voetbalproduct commerce_product'
+  - 'edit terms in categorie'
+  - 'edit terms in club'
+  - 'edit terms in competitie'
+  - 'edit terms in merk'
+  - 'edit terms in seizoen'
+  - 'manage voetbalartikel commerce_product_variation'
+  - 'update any voetbalproduct commerce_product'
+  - 'update default commerce_order'
+  - 'use text format basic_html'
+  - 'view commerce_order'
+  - 'view commerce_product_attribute'
+  - 'view commerce_store'
+  - 'view default commerce_order'
+  - 'view the administration theme'
+  - 'view voetbalproduct commerce_product'

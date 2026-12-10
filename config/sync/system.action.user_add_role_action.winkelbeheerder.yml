@@ -1,0 +1,14 @@
+uuid: 2778f0b5-e390-4a26-9658-c5e395ad90e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.winkelbeheerder
+  module:
+    - user
+id: user_add_role_action.winkelbeheerder
+label: 'Add the Winkelbeheerder role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: winkelbeheerder
