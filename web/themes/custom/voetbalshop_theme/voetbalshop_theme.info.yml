@@ -1,0 +1,29 @@
+name: Voetbalshop
+type: theme
+'base theme': false
+version: 1.0.0
+libraries:
+  - voetbalshop_theme/base
+  - voetbalshop_theme/messages
+  - core/normalize
+  - voetbalshop_theme/custom
+  - contextual/drupal.contextual-links
+  - contextual/drupal.contextual-toolbar
+libraries-extend:
+  user/drupal.user:
+    - voetbalshop_theme/user
+  core/drupal.dropbutton:
+    - voetbalshop_theme/dropbutton
+  core/drupal.dialog:
+    - voetbalshop_theme/dialog
+  file/drupal.file:
+    - voetbalshop_theme/file
+  core/drupal.item-list:
+    - voetbalshop_theme/item-list
+  core/drupal.progress:
+    - voetbalshop_theme/progress
+  core/drupal.tablesort:
+    - voetbalshop_theme/drupal.tablesort
+description: ''
+core_version_requirement: ^11
+generator: 'starterkit_theme:11.4.14'

@@ -1,0 +1,22 @@
+uuid: 17ba624e-3b04-4d1c-9744-4ed5deef7421
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - voetbalshop_theme
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: voetbalshop_theme_breadcrumbs
+theme: voetbalshop_theme
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -11,6 +11,7 @@ dependencies:
     - field.field.commerce_product.voetbalproduct.field_competitie
     - field.field.commerce_product.voetbalproduct.field_merk
     - field.field.commerce_product.voetbalproduct.field_seizoen
+    - image.style.large
   module:
     - commerce_product
     - image
@@ -25,58 +26,58 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 11
+    weight: 3
     region: content
   field_afbeelding:
     type: image
-    label: above
+    label: hidden
     settings:
       image_link: ''
-      image_style: ''
+      image_style: large
       image_loading:
         attribute: lazy
     third_party_settings: {  }
-    weight: 12
+    weight: 1
     region: content
   field_categorie:
     type: entity_reference_label
-    label: above
+    label: inline
     settings:
       link: true
     third_party_settings: {  }
-    weight: 13
+    weight: 4
     region: content
   field_club:
     type: entity_reference_label
-    label: above
+    label: inline
     settings:
       link: true
     third_party_settings: {  }
-    weight: 14
+    weight: 5
     region: content
   field_competitie:
     type: entity_reference_label
-    label: above
+    label: inline
     settings:
       link: true
     third_party_settings: {  }
-    weight: 15
+    weight: 6
     region: content
   field_merk:
     type: entity_reference_label
-    label: above
+    label: inline
     settings:
       link: true
     third_party_settings: {  }
-    weight: 16
+    weight: 7
     region: content
   field_seizoen:
     type: entity_reference_label
-    label: above
+    label: inline
     settings:
       link: true
     third_party_settings: {  }
-    weight: 17
+    weight: 8
     region: content
   title:
     type: string
@@ -85,7 +86,7 @@ content:
       link_to_entity: false
       link_rel: canonical
     third_party_settings: {  }
-    weight: -5
+    weight: 0
     region: content
   variations:
     type: commerce_add_to_cart
@@ -93,7 +94,7 @@ content:
     settings:
       combine: true
     third_party_settings: {  }
-    weight: 10
+    weight: 2
     region: content
 hidden:
   created: true

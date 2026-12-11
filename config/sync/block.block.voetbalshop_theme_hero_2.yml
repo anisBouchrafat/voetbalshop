@@ -1,0 +1,28 @@
+uuid: fef34b6b-4b86-4ff4-ad44-f9de494293c7
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:a673ce7f-b6e8-472d-969d-73983abfd0b7'
+  module:
+    - block_content
+    - system
+  theme:
+    - voetbalshop_theme
+id: voetbalshop_theme_hero_2
+theme: voetbalshop_theme
+region: highlighted
+weight: 0
+provider: null
+plugin: 'block_content:a673ce7f-b6e8-472d-969d-73983abfd0b7'
+settings:
+  id: 'block_content:a673ce7f-b6e8-472d-969d-73983abfd0b7'
+  label: Hero
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

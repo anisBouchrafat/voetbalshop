@@ -1,0 +1,29 @@
+uuid: 4f30e84e-a217-4575-9f74-b48c7327a9d0
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_variation_type.voetbalartikel
+    - field.field.commerce_product_variation.voetbalartikel.attribute_maat
+  module:
+    - commerce_price
+id: commerce_product_variation.voetbalartikel.default
+targetEntityType: commerce_product_variation
+bundle: voetbalartikel
+mode: default
+content:
+  price:
+    type: commerce_price_default
+    label: hidden
+    settings:
+      strip_trailing_zeroes: false
+      currency_display: symbol
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  attribute_maat: true
+  list_price: true
+  product_id: true
+  sku: true
+  title: true

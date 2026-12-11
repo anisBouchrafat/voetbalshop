@@ -1,0 +1,22 @@
+uuid: efd2caa8-3251-4623-ab82-5d9c60a8b14a
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - voetbalshop_theme
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: voetbalshop_theme_content
+theme: voetbalshop_theme
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }
