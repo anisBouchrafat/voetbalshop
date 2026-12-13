@@ -1,0 +1,4 @@
+administer voetbalshop extras:
+  title: 'Voetbalshop instellingen beheren'
+  description: 'Drempel voor gratis verzending wijzigen.'
+  restrict access: true

@@ -1,0 +1,15 @@
+voetbalshop_extras.maatadvies:
+  path: '/maatadvies'
+  defaults:
+    _controller: '\Drupal\voetbalshop_extras\Controller\MaatadviesController::page'
+    _title: 'Maatadvies'
+  requirements:
+    _permission: 'access content'
+
+voetbalshop_extras.settings:
+  path: '/admin/config/voetbalshop'
+  defaults:
+    _form: '\Drupal\voetbalshop_extras\Form\SettingsForm'
+    _title: 'Voetbalshop instellingen'
+  requirements:
+    _permission: 'administer voetbalshop extras'

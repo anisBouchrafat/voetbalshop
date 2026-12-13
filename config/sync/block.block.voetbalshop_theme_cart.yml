@@ -8,8 +8,8 @@ dependencies:
     - voetbalshop_theme
 id: voetbalshop_theme_cart
 theme: voetbalshop_theme
-region: header
-weight: 0
+region: secondary_menu
+weight: -6
 provider: null
 plugin: commerce_cart
 settings:

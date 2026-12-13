@@ -1,0 +1,8 @@
+name: 'Voetbalshop Extras'
+type: module
+description: 'Eigen module voor Voetbalshop United: gratis verzending blok, maatadvies en instellingen.'
+package: Voetbalshop
+core_version_requirement: ^11
+dependencies:
+  - commerce_cart:commerce_cart
+  - drupal:block
