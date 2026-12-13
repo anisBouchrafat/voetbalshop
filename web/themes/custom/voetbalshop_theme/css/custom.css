@@ -242,3 +242,77 @@ select {
   font-weight: 600;
   text-align: center;
 }
+
+/* ---------- Productpagina ---------- */
+.product--view-mode-full {
+  background: var(--white);
+  border: 1px solid var(--pink-accent);
+  border-radius: 14px;
+  padding: 1.5rem;
+  max-width: 800px;
+  box-shadow: 0 2px 6px rgba(122, 31, 61, 0.08);
+}
+.product--view-mode-full img { max-width: 100%; height: auto; border-radius: 10px; }
+.product--view-mode-full .field--name-price,
+.product--view-mode-full .product--variation-field--variation_price__default {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--bordeaux);
+}
+.commerce-order-item-add-to-cart-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  margin: 1rem 0;
+}
+.commerce-order-item-add-to-cart-form label { font-weight: 600; }
+
+/* ---------- Karretje ---------- */
+.cart-form table,
+.view-commerce-cart-form table {
+  max-width: none;
+  width: 100%;
+}
+.cart-form .form-actions,
+.view-commerce-cart-form .form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.cart-form input[type="number"],
+.view-commerce-cart-form input[type="number"] {
+  width: 5rem;
+  padding: 0.4rem;
+  border: 1px solid var(--pink-accent);
+  border-radius: 6px;
+}
+
+/* ---------- Checkout ---------- */
+.layout-checkout-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.layout-checkout-form fieldset,
+.checkout-pane {
+  background: var(--white);
+  border: 1px solid var(--pink-accent);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.layout-region-checkout-secondary {
+  background: var(--white);
+  border: 1px solid var(--pink-accent);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+.checkout-pane legend,
+.layout-checkout-form legend { font-weight: 700; color: var(--bordeaux-dark); }
+
+@media (max-width: 800px) {
+  .layout-checkout-form { grid-template-columns: 1fr; }
+}

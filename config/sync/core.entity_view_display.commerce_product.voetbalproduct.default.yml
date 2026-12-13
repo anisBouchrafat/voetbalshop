@@ -26,7 +26,7 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 3
+    weight: 2
     region: content
   field_afbeelding:
     type: image
@@ -37,7 +37,7 @@ content:
       image_loading:
         attribute: lazy
     third_party_settings: {  }
-    weight: 1
+    weight: 0
     region: content
   field_categorie:
     type: entity_reference_label
@@ -45,7 +45,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 4
+    weight: 3
     region: content
   field_club:
     type: entity_reference_label
@@ -53,7 +53,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 5
+    weight: 4
     region: content
   field_competitie:
     type: entity_reference_label
@@ -61,7 +61,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 6
+    weight: 5
     region: content
   field_merk:
     type: entity_reference_label
@@ -69,7 +69,7 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 7
+    weight: 6
     region: content
   field_seizoen:
     type: entity_reference_label
@@ -77,26 +77,18 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 8
-    region: content
-  title:
-    type: string
-    label: hidden
-    settings:
-      link_to_entity: false
-      link_rel: canonical
-    third_party_settings: {  }
-    weight: 0
+    weight: 7
     region: content
   variations:
     type: commerce_add_to_cart
-    label: above
+    label: hidden
     settings:
       combine: true
     third_party_settings: {  }
-    weight: 2
+    weight: 1
     region: content
 hidden:
   created: true
   stores: true
+  title: true
   uid: true

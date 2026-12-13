@@ -252,13 +252,13 @@ display:
       exposed_form:
         type: basic
         options:
-          submit_button: Apply
-          reset_button: false
-          reset_button_label: Reset
-          exposed_sorts_label: 'Sort by'
+          submit_button: Zoeken
+          reset_button: true
+          reset_button_label: Wissen
+          exposed_sorts_label: 'Sorteer op'
           expose_sort_order: true
-          sort_asc_label: Asc
-          sort_desc_label: Desc
+          sort_asc_label: 'A tot Z'
+          sort_desc_label: 'Z tot A'
       access:
         type: none
         options: {  }
@@ -279,7 +279,7 @@ display:
           plugin_id: standard
           order: ASC
           expose:
-            label: Title
+            label: Naam
             field_identifier: title
           exposed: true
       arguments: {  }
@@ -545,7 +545,7 @@ display:
           exposed: true
           expose:
             operator_id: title_op
-            label: Title
+            label: Naam
             description: ''
             use_operator: false
             operator: title_op
