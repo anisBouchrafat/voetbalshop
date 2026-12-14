@@ -316,3 +316,33 @@ select {
 @media (max-width: 800px) {
   .layout-checkout-form { grid-template-columns: 1fr; }
 }
+
+.layout-region-checkout-secondary table {
+  max-width: none;
+  width: 100%;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+.layout-region-checkout-secondary td {
+  padding: 0.25rem 0.5rem;
+  border-bottom: none;
+}
+/* ---------- Checkout: layout en zijkolom (overschrijft eerder blok) ---------- */
+.layout-checkout-form {
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+}
+.layout-region-checkout-main { min-width: 0; }
+.layout-region-checkout-secondary { min-width: 0; }
+
+@media (max-width: 800px) {
+  .layout-checkout-form { grid-template-columns: 1fr; }
+}
+
+/* Checkout: eigen breedtes van Commerce uitzetten, grid regelt de layout */
+.layout-checkout-form .layout-region-checkout-main,
+.layout-checkout-form .layout-region-checkout-secondary {
+  width: auto;
+  float: none;
+  margin: 0;
+}

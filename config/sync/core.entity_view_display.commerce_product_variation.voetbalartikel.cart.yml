@@ -1,0 +1,34 @@
+uuid: 86d6a604-3c74-4864-962d-077e135e8f11
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_variation_type.voetbalartikel
+    - core.entity_view_mode.commerce_product_variation.cart
+    - field.field.commerce_product_variation.voetbalartikel.attribute_maat
+  module:
+    - layout_builder
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: commerce_product_variation.voetbalartikel.cart
+targetEntityType: commerce_product_variation
+bundle: voetbalartikel
+mode: cart
+content:
+  title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  attribute_maat: true
+  list_price: true
+  price: true
+  product_id: true
+  sku: true
