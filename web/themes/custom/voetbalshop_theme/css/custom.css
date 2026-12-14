@@ -346,3 +346,20 @@ select {
   float: none;
   margin: 0;
 }
+
+@media (max-width: 700px) {
+  .site-header a {
+    display: inline-block;
+    padding: 0.4rem 0.25rem;
+  }
+  .cart-form table,
+  .view-commerce-cart-form table {
+    font-size: 0.85rem;
+  }
+  .cart-form td,
+  .cart-form th,
+  .view-commerce-cart-form td,
+  .view-commerce-cart-form th {
+    padding: 0.5rem 0.4rem;
+  }
+}
